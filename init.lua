@@ -1,6 +1,9 @@
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 
+-- Never ask the terminal to ring its audible bell.
+vim.opt.belloff = "all"
+
 require("config.lazy")
 require("config.keyboard_protocol")
 require("config.whitespace")
